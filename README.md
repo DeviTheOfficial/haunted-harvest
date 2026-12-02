@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Haunted Harvest - a fan-made expansion for Risk of Rain 2" width="100%">
-</p>
+<h1 align="center">Haunted Harvest</h1>
+
+<p align="center">A fan-made expansion for Risk of Rain 2</p>
 
 <p align="center">
   <img alt="Game" src="https://img.shields.io/badge/game-Risk%20of%20Rain%202-ff7a12?style=for-the-badge&labelColor=120a08">
