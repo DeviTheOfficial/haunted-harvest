@@ -53,8 +53,8 @@
 | <img src="assets/icons/surgeon/SkillSpecialAlt.png" width="56"> | **Severance**<br><sub>Special, alternate</sub> | Yank the shears open, blitz forward, then SNIP. Kills weakened enemies outright, bosses included if they are low enough. |
 
 <p align="center">
-  <img src="assets/surgeon-incision.gif" alt="Circular Incision: coil, whip and snip" width="100%"><br>
-  <sub>Circular Incision, from three cameras</sub>
+  <img src="assets/surgeon-slam.gif" alt="Blunt Trauma: the plunge, the shockwave and the rift cracks" width="100%"><br>
+  <sub>Blunt Trauma: the plunge, the shockwave, and reality tearing open. Preview render, slowed down.</sub>
 </p>
 
 <p align="center">
